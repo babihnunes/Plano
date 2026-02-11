@@ -1,0 +1,7 @@
+{
+  "name": "Amor em Plano - Romantic Weekend Planner",
+  "description": "A beautiful, interactive planner for couples to maintain romance during weekends with or without kids, featuring AI-generated date ideas and connection prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
