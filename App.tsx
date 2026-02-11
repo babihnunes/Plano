@@ -34,10 +34,10 @@ const App: React.FC = () => {
           <HeartIcon className="w-10 h-10 text-pink-500 animate-pulse" />
         </div>
         <h1 className="text-4xl md:text-6xl font-romantic text-emerald-900 mb-4 drop-shadow-sm">
-          Plano pra manter o amor quentinho
+          Babi & Silas
         </h1>
         <p className="text-gray-600 max-w-2xl mx-auto text-lg">
-          Fim de semana com as crianças e fim de semana só do casal. Simples, acessível e cheio de carinho.
+          Nosso plano para manter o amor quentinho com <strong>Leona e Mariah</strong> e nos nossos momentos a sós.
         </p>
       </header>
 
@@ -53,7 +53,7 @@ const App: React.FC = () => {
             }`}
           >
             <Users className="w-5 h-5" />
-            Com Crianças
+            Com as Meninas
           </button>
           <button
             onClick={() => setActiveTab(TabType.COUPLE)}
@@ -64,21 +64,21 @@ const App: React.FC = () => {
             }`}
           >
             <Heart className="w-5 h-5" />
-            Só o Casal
+            Babi & Silas
           </button>
         </div>
 
         {/* Plan Section */}
         <div className="space-y-8">
           {/* Section Header */}
-          <div className="bg-emerald-800 text-white p-8 rounded-[2rem] shadow-2xl relative overflow-hidden">
+          <div className="bg-emerald-800 text-white p-8 rounded-[2rem] shadow-2xl relative overflow-hidden border-b-4 border-emerald-900">
             <div className="absolute top-0 right-0 p-8 opacity-10">
               <BookOpen className="w-32 h-32" />
             </div>
             <div className="relative z-10">
               <div className="flex items-center gap-3 mb-2">
                 <span className="bg-emerald-600/50 text-emerald-100 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full">
-                  Objetivo
+                  Foco Atual
                 </span>
               </div>
               <h2 className="text-3xl font-bold mb-2">{currentPlan.title}</h2>
@@ -115,7 +115,7 @@ const App: React.FC = () => {
                     </div>
                     <span className={`text-gray-700 leading-relaxed ${
                       completedActivities.has(`${day.id}-${idx}`) ? 'line-through' : ''
-                    }`} dangerouslySetInnerHTML={{ __html: activity.replace(/<b>(.*?)<\/b>/g, '<strong>$1</strong>') }} />
+                    }`} dangerouslySetInnerHTML={{ __html: activity }} />
                   </li>
                 ))}
               </ul>
@@ -127,20 +127,20 @@ const App: React.FC = () => {
             <div className="flex gap-3">
               <Sparkles className="w-6 h-6 text-amber-500 shrink-0" />
               <div>
-                <p className="font-bold text-amber-900 mb-1">Regra de Ouro</p>
-                <p className="text-amber-800">Consistência é melhor que intensidade. Pequenos rituais diários mantêm a conexão viva.</p>
+                <p className="font-bold text-amber-900 mb-1">Dica de Ouro</p>
+                <p className="text-amber-800">O amor de Babi e Silas é o alicerce para Leona e Mariah. Cuidar de vocês é cuidar delas.</p>
               </div>
             </div>
           </div>
 
           {/* AI Idea Generator */}
-          <IdeaGenerator context={activeTab === TabType.KIDS ? 'Fim de semana com crianças presentes' : 'Fim de semana focado apenas no casal'} />
+          <IdeaGenerator context={activeTab === TabType.KIDS ? 'Babi e Silas com as crianças Leona e Mariah' : 'Babi e Silas em um momento romântico a sós'} />
 
           {/* Fixed Questions Section */}
           <div className="bg-white rounded-3xl p-8 shadow-lg border border-gray-100 mt-12">
             <h3 className="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
               <MessageCircleHeart className="w-7 h-7 text-pink-500" />
-              Perguntas para o Momento Casal
+              Conexão para o Casal
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {QUESTIONS.map((q, i) => (
@@ -154,8 +154,8 @@ const App: React.FC = () => {
 
         {/* Footer */}
         <footer className="mt-20 text-center pb-12">
-          <p className="text-romantic text-2xl text-emerald-800 mb-2">Plano feito com carinho 💚</p>
-          <p className="text-gray-400 text-sm">Amor em Plano • 2024</p>
+          <p className="text-romantic text-2xl text-emerald-800 mb-2">Babi ❤️ Silas ❤️ Leona ❤️ Mariah</p>
+          <p className="text-gray-400 text-sm">Amor em Plano • 2026</p>
         </footer>
       </main>
     </div>
